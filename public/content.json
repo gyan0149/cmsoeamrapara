@@ -1,1 +1,165 @@
-{"rev":0}
+{
+ "rev": 1,
+ "teachers": [
+  {
+   "id": "t01",
+   "name": "Chandan Kumar",
+   "designation": "Principal (PGT)",
+   "subject": "History",
+   "qualification": "MA, B.Ed",
+   "experience": "since 21/11/2017"
+  },
+  {
+   "id": "t02",
+   "name": "Taraknath Maji",
+   "designation": "PGT",
+   "subject": "English",
+   "qualification": "MA, B.Ed",
+   "experience": "since 12/12/2018"
+  },
+  {
+   "id": "t03",
+   "name": "Tithi Ghosh",
+   "designation": "PGT",
+   "subject": "Sanskrit",
+   "qualification": "MA, B.Ed",
+   "experience": "since 19/07/2024"
+  },
+  {
+   "id": "t04",
+   "name": "Usha Kiran Hembrom",
+   "designation": "PGT",
+   "subject": "Mathematics",
+   "qualification": "M.Sc, B.Ed",
+   "experience": "since 19/07/2024"
+  },
+  {
+   "id": "t05",
+   "name": "Somnath Srivastaw",
+   "designation": "PGT",
+   "subject": "Hindi",
+   "qualification": "MA, B.Ed",
+   "experience": "since 31/07/2024"
+  },
+  {
+   "id": "t06",
+   "name": "Rajiv Das",
+   "designation": "PGT",
+   "subject": "Geography",
+   "qualification": "MA, B.Ed",
+   "experience": "since 12/12/2018"
+  },
+  {
+   "id": "t07",
+   "name": "Sneh Malti Soren",
+   "designation": "TGT",
+   "subject": "Sanskrit",
+   "qualification": "BA, B.Ed",
+   "experience": "since 21/01/2019"
+  },
+  {
+   "id": "t08",
+   "name": "Md. Serajul Islam",
+   "designation": "TGT",
+   "subject": "Urdu",
+   "qualification": "Alim, Fazil, B.Ed",
+   "experience": "since 22/01/2019"
+  },
+  {
+   "id": "t09",
+   "name": "Santosh Kumar Tuddu",
+   "designation": "TGT",
+   "subject": "Physical and Health Education",
+   "qualification": "BA, B.P.Ed",
+   "experience": "since 28/01/2019"
+  },
+  {
+   "id": "t10",
+   "name": "Sheela Soren",
+   "designation": "TGT",
+   "subject": "Science (Biology / Chemistry)",
+   "qualification": "B.Sc, B.Ed",
+   "experience": "since 29/01/2019"
+  },
+  {
+   "id": "t11",
+   "name": "Elizabeth Tudu",
+   "designation": "TGT",
+   "subject": "Hindi",
+   "qualification": "BA, B.Ed",
+   "experience": "since 27/06/2019"
+  },
+  {
+   "id": "t12",
+   "name": "Hiroshil Hansdah",
+   "designation": "TGT",
+   "subject": "Social Science (Economics)",
+   "qualification": "BA, B.Ed",
+   "experience": "since 22/01/2019"
+  },
+  {
+   "id": "t13",
+   "name": "Kiranlata Tudu",
+   "designation": "TGT",
+   "subject": "Santhali",
+   "qualification": "BA, B.Ed",
+   "experience": "since 22/05/2023"
+  },
+  {
+   "id": "t14",
+   "name": "Md. Khalid Hussain",
+   "designation": "TGT",
+   "subject": "Mathematics and Physics",
+   "qualification": "B.Sc, B.Ed",
+   "experience": "since 22/05/2023"
+  },
+  {
+   "id": "t15",
+   "name": "John Subhash Murmu",
+   "designation": "TGT",
+   "subject": "English",
+   "qualification": "BA, B.Ed",
+   "experience": "since 04/08/2010"
+  },
+  {
+   "id": "t16",
+   "name": "Tarkeshwar Kumar",
+   "designation": "Lab Assistant",
+   "subject": "Chemistry",
+   "qualification": "B.Sc",
+   "experience": "since 04/01/2024"
+  },
+  {
+   "id": "t17",
+   "name": "Paltu Mondal",
+   "designation": "Lab Assistant",
+   "subject": "Biology",
+   "qualification": "M.Sc, B.Ed",
+   "experience": "since 04/01/2024"
+  },
+  {
+   "id": "t18",
+   "name": "Avinash Kumar",
+   "designation": "Clerk",
+   "subject": "Office",
+   "qualification": "MA, B.Ed",
+   "experience": "since 12/08/2021"
+  },
+  {
+   "id": "t19",
+   "name": "Kailash Soren",
+   "designation": "Peon",
+   "subject": "Office",
+   "qualification": "Intermediate",
+   "experience": "since 01/12/1998"
+  },
+  {
+   "id": "t20",
+   "name": "Rajendra Das",
+   "designation": "Peon",
+   "subject": "Office",
+   "qualification": "Matric",
+   "experience": "since 20/01/2006"
+  }
+ ]
+}
