@@ -6,12 +6,12 @@ export const SITE_ID = "cmsoeamrapara";
 export const SITE_UDISE = "20101207403";
 
 export const SCHOOL_LIST: SchoolBase[] = [
-  { slNo: 57, udise: "20101207403", district: "Pakur", block: "Amrapara", name: "CM SoE RAJKIYAKRIT +2 HIGH SCHOOL AMARAPARA", classFrom: 9, classTo: 12, hmName: "Chandan Kumar", hmPhone: "6299764255" },
+  { slNo: 57, udise: "20101207403", district: "Pakur", block: "Amrapara", name: "CM SoE RAJKIYAKRIT +2 HIGH SCHOOL AMRAPARA", classFrom: 9, classTo: 12, hmName: "Chandan Kumar", hmPhone: "6299764255" },
 ];
 
 const EXTRAS: Record<string, SchoolExtra> = {
   "20101207403": {
-    village: "Amarapara",
+    village: "Amrapara",
     hmPhoto: "amr-principal.jpg",
     bannerPhoto: "amr-school-group.jpg",
     photos: [

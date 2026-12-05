@@ -1,6 +1,6 @@
-# CM SoE Rajkiyakrit +2 High School Amarapara – website
+# CM SoE Rajkiyakrit +2 High School Amrapara – website
 
-Website of CM School of Excellence, Amarapara (Block Amrapara, District Pakur, Jharkhand), U-DISE 20101207403.
+Website of CM School of Excellence, Amrapara (Block Amrapara, District Pakur, Jharkhand), U-DISE 20101207403.
 
 Built with React + TypeScript + Vite + Tailwind, deployed to GitHub Pages.
 
