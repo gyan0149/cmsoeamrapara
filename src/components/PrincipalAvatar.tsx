@@ -1,8 +1,14 @@
 import { useId } from "react";
+import { imageUrl } from "../data/schools";
+import { useSchool } from "../schoolContext";
 
 // Photo-style placeholder (studio backdrop + silhouette) until the principal's real photo is added.
 export function PrincipalAvatar({ className = "h-32 w-32" }: { className?: string }) {
   const id = useId();
+  const school = useSchool();
+  if (school.hmPhoto) {
+    return <img src={imageUrl(school.hmPhoto)} alt={school.hmName ?? "Principal"} className={`rounded-full object-cover ${className}`} />;
+  }
   return (
     <svg viewBox="0 0 120 120" className={`rounded-full ${className}`} role="img" aria-label="Principal's photo coming soon">
       <defs>

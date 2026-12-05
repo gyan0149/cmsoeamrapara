@@ -331,9 +331,11 @@ export function HomePage() {
               <div className="flex flex-col gap-5 sm:flex-row">
                 <div className="flex shrink-0 flex-col items-center text-center sm:w-36">
                   <PrincipalAvatar className="h-24 w-24 ring-4 ring-accent-400" />
-                  <span className="mt-1 text-[11px] text-slate-400">
-                    {t("Photo coming soon", "फ़ोटो जल्द")}
-                  </span>
+                  {!school.hmPhoto && (
+                    <span className="mt-1 text-[11px] text-slate-400">
+                      {t("Photo coming soon", "फ़ोटो जल्द")}
+                    </span>
+                  )}
                   <div className="mt-1 font-semibold text-brand-800">
                     {name}
                   </div>
